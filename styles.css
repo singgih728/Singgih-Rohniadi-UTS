@@ -1,0 +1,87 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(180deg, #e3f2fd, #ffffff);
+  color: #333;
+  text-align: center;
+}
+
+header.hero {
+  background: url('motor.jpg') no-repeat center/cover;
+  height: 100vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+header.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+header.hero p {
+  max-width: 600px;
+  font-size: 1.2em;
+  margin-bottom: 30px;
+}
+
+header.sub-header {
+  background: #007bff;
+  color: white;
+  padding: 20px;
+  border-bottom: 5px solid #0056b3;
+}
+
+main {
+  padding: 20px;
+}
+
+.card {
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  padding: 20px;
+  display: inline-block;
+  text-align: left;
+  max-width: 600px;
+  width: 90%;
+  margin: 20px auto;
+}
+
+.btn-primary, .btn-secondary {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+  margin: 10px;
+}
+
+.btn-primary {
+  background: #007bff;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #0056b3;
+}
+
+.btn-secondary {
+  background: #ccc;
+  color: #333;
+}
+
+.btn-secondary:hover {
+  background: #999;
+}
+
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  background: #f0f0f0;
+  font-size: 0.9em;
+  color: #555;
+}
